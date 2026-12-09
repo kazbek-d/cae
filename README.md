@@ -87,6 +87,6 @@ To scale from the standalone Rust MVP to enterprise multi-entity workloads in th
 **CAE Data LLC** — Austin, Texas, USA  
 **Founder & Principal Architect:** Kazbek Dzarasov
 
-* **Website:** [caedata.io](https://caedata.io)
+* **Website:** [caedata.io](https://www.caedata.io)
 * **LinkedIn:** [linkedin.com/in/kazbek-dzarasov-6769a83a](https://linkedin.com/in/kazbek-dzarasov-6769a83a)
 * **Repository:** [github.com/kazbek-d/cae](https://github.com/kazbek-d/cae)
